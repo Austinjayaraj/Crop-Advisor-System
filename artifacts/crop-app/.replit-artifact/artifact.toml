@@ -1,0 +1,22 @@
+kind = "web"
+previewPath = "/"
+title = "Crop Recommendation App"
+version = "1.0.0"
+id = "artifacts/crop-app"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 3000
+
+[services.development]
+run = "streamlit run /home/runner/workspace/crop_recommendation/app.py --server.port 3000 --server.address 0.0.0.0 --server.headless true --server.enableCORS false --server.enableXsrfProtection false"
+
+[services.env]
+PORT = "3000"
+BASE_PATH = "/"
